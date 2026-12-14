@@ -1,0 +1,13 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "TrixMoji",
+  "description": "The official TrixMoji identity.",
+  "image": "https://i2c.seadn.io/ethereum/0xfb76734ba3ff2f336894a263fe80fb43e4a6101b/1030abc6fcae62d0cbc5705fc52d09/781030abc6fcae62d0cbc5705fc52d09.png?w=1000",
+  "services": [],
+  "registrations": [
+    {
+      "agentId": 56942,
+      "agentRegistry": "eip155:1:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
+    }
+  ]
+}
